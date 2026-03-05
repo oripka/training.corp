@@ -1,0 +1,25 @@
+name: Bug report
+about: Report a bug for the CRM app
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use issue title prefix `[bot:<runid>]` when testing OpenClaw issue bot.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      placeholder: What is broken?
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction
+      placeholder: Steps to reproduce
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
